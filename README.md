@@ -30,3 +30,7 @@ ai-paper-daily/
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-01 | Day 01 | ReAct: Synergizing Reasoning and Acting in Language Models | 经典奠基 | Agent 架构 | Thought-Action-Observation, 幻觉抑制, 轨迹推理 | [Day01-ReAct.md](papers/2026-12/Day01-ReAct.md) | 已完成 |
 | 2026-12-01 | Day 02 | Agent-as-a-Judge: Evaluate Agents with Agents | 近期前沿 | Agent 评测 | 主动取证裁判, DevAI, 轨迹与需求级评测 | [Day02-Agent-as-a-Judge.md](papers/2026-12/Day02-Agent-as-a-Judge.md) | 学习中 |
+| 2026-12-02 | Day 03 | MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework | 经典奠基 | Multi-Agent | SOP 流水线, 结构化通信, Pub-Sub 消息池 | [Day03-MetaGPT.md](papers/2026-12/Day03-MetaGPT.md) | 学习中 |
+| 2026-12-03 | Day 04 | Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models | 近期前沿 | 上下文工程 | Evolving Playbook, 增量 Delta 更新, 防上下文坍缩 | [Day04-ACE.md](papers/2026-12/Day04-ACE.md) | 学习中 |
+| 2026-12-04 | Day 05 | Let's Verify Step by Step | 经典奠基 | 推理与 RL | PRM vs ORM, PRM800K, 过程监督, Best-of-N, 主动学习 | [Day05-LetsVerifyStepByStep.md](papers/2026-12/Day05-LetsVerifyStepByStep.md) | 学习中 |
+| 2026-12-04 | Day 06 | Time to Ground: Can GUI Grounding Match Human Efficiency? (ScreenSpot-Efficiency) | 近期前沿 | Agent 评测 | GUI Grounding, ScreenSpot-Efficiency, H-GATE, 延迟-准确率权衡 | [Day06-ScreenSpot-Efficiency.md](papers/2026-12/Day06-ScreenSpot-Efficiency.md) | 学习中 |
