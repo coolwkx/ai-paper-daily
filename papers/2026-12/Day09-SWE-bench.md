@@ -3,6 +3,7 @@
 - **论文原文**：SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (ICLR 2024 Oral / arXiv 2023.10)
 - **作者 / 机构**：Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan（Princeton University 等）
 - **论文链接**：https://arxiv.org/abs/2310.06770
+- **完整中文译本**：[SWE-bench_ICLR2024_完整中文译本.md](../../translations/SWE-bench/SWE-bench_ICLR2024_完整中文译本.md)
 - **开源代码**：有 — [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench)（原 `princeton-nlp/SWE-bench`）
 - **类型**：经典奠基
 - **所属模块**：Agent 评测（Coding Agent 真实软件工程评测基准）

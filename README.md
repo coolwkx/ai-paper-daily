@@ -21,6 +21,7 @@ ai-paper-daily/
 │   └── paper-note-template.md # 单篇论文标准笔记模板
 ├── papers/
 │   └── YYYY-MM/               # 按月归档的每日论文笔记
+├── translations/              # 论文完整中文译本与配图
 └── weekly/                    # 每周主题横向对比与复盘
 ```
 
@@ -36,5 +37,5 @@ ai-paper-daily/
 | 2026-12-04 | Day 06 | Time to Ground: Can GUI Grounding Match Human Efficiency? (ScreenSpot-Efficiency) | 近期前沿 | Agent 评测 | GUI Grounding, ScreenSpot-Efficiency, H-GATE, 延迟-准确率权衡 | [Day06-ScreenSpot-Efficiency.md](papers/2026-12/Day06-ScreenSpot-Efficiency.md) | 学习中 |
 | 2026-12-08 | Day 07 | Reflexion: Language Agents with Verbal Reinforcement Learning | 经典奠基 | Agent 架构 | 口头强化学习, 自我反思, 情景记忆, 评估器瓶颈 | [Day07-Reflexion.md](papers/2026-12/Day07-Reflexion.md) | 学习中 |
 | 2026-12-09 | Day 08 | Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents | 近期前沿 | GUI Agent | Mixture-of-Grounding, 前瞻式分层规划, 通才-专才组合, OSWorld | [Day08-Agent-S2.md](papers/2026-12/Day08-Agent-S2.md) | 学习中 |
-| 2026-12-10 | Day 09 | SWE-bench: Can Language Models Resolve Real-World GitHub Issues? | 经典奠基 | Agent 评测 | 真实仓库级基准, Docker 沙盒, FAIL_TO_PASS/PASS_TO_PASS, SWE-bench Verified | [Day09-SWE-bench.md](papers/2026-12/Day09-SWE-bench.md) | 学习中 |
+| 2026-12-10 | Day 09 | SWE-bench: Can Language Models Resolve Real-World GitHub Issues? | 经典奠基 | Agent 评测 | 真实仓库级基准, Docker 沙盒, FAIL_TO_PASS/PASS_TO_PASS, SWE-bench Verified | [Day09-SWE-bench.md](papers/2026-12/Day09-SWE-bench.md) · [完整译本](translations/SWE-bench/SWE-bench_ICLR2024_完整中文译本.md) | 学习中 |
 | 2026-12-14 | Day 10 | Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning | 近期前沿 | 推理与 RL | 交替推理检索, Retrieved Token Masking, PPO vs GRPO, 结果奖励 | [Day10-Search-R1.md](papers/2026-12/Day10-Search-R1.md) | 学习中 |
